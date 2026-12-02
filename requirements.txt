@@ -1,0 +1,7 @@
+# Versions recorded on the rented RTX 5090 / RTX 4090 machines (env_versions.json
+# of every run reported in the paper). The machines were destroyed after the runs,
+# so a full `pip freeze` is not available.
+python==3.12
+torch==2.14.1
+transformers==5.5.0
+unsloth==2026.10.9
